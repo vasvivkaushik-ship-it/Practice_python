@@ -1,0 +1,11 @@
+a= int(input("Enter number 1 : "))
+b= int(input("Enter number 2 : "))
+print("Number a is : ",a )
+print("Number b is : ",b )
+print("The sum is : ", a+b)
+
+c= int(input("Enter Number 1 : "))
+d= int(input("Enter Number 2 : "))
+print("Number c is : ", c)
+print(" Number d is : ",d)
+print("Sum is: ", c+d )
